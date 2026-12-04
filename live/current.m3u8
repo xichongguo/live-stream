@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="南充综合" group-title="本地节目",南充综合
-https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=9e9d27a50a0f78652ebfde40fd14db2e&wsTime=1796397660
+https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=44880845c4882f3340e64c82c1c03edf&wsTime=1796467843
 #EXTINF:-1 tvg-name="西充综合" group-title="本地节目",西充综合
 https://bl.xichongtv.cn/xcrm206/ZHPD1126.m3u8?auth_key=1795685737-0-0-1f1dee54952b7e27ceba8f62619ee661
 #EXTINF:-1 tvg-name="充超" group-title="本地节目",充超
@@ -3191,12 +3191,24 @@ https://live.ottiptv.cc/huya/23824164
 http://122.224.58.42:85/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="星空卫视频道" group-title="卫视频道",星空卫视频道
 http://171.213.220.107:8800/udp/239.93.0.156:2193
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+https://live.chinacert.cftest5.cn/cnmg/live/608917627
+#EXTINF:-1 tvg-name="(国)大湾区卫视" group-title="卫视频道",(国)大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="(外)大湾区卫视" group-title="卫视频道",(外)大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdgj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广东体育" group-title="体育频道",广东体育
+https://cdn.qd.je/163189/gdty
 #EXTINF:-1 tvg-name="云南虫谷频道" group-title="地方频道",云南虫谷频道
 http://cfss.cc/cdn/huya/11352898.flv
 #EXTINF:-1 tvg-name="西藏小子" group-title="地方频道",西藏小子
 https://vip.ffzy-play7.com/20221224/9675_24c6d3c7/2000k/hls/mixed.m3u8
 #EXTINF:-1 tvg-name="上海正午2上海骑士" group-title="地方频道",上海正午2上海骑士
 https://vip.ffzy-play7.com/20230131/12903_9b7878c4/2000k/hls/mixed.m3u8
+#EXTINF:-1 tvg-name="广东珠江" group-title="地方频道",广东珠江
+https://cdn.qd.je/163189/gdzj
+#EXTINF:-1 tvg-name="四川科教" group-title="地方频道",四川科教
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-name="成龙" group-title="电影/电视剧",成龙
 http://cfss.cc/cdn/huya/11342386.flv
 #EXTINF:-1 tvg-name="黄渤" group-title="电影/电视剧",黄渤
@@ -3983,3 +3995,67 @@ https://vip.ffzy-play7.com/20221228/10089_77f8bcef/2000k/hls/mixed.m3u8
 https://vip.ffzy-play7.com/20221113/4138_27357f3c/2000k/hls/mixed.m3u8
 #EXTINF:-1 tvg-name="金装武术电影大全" group-title="电影/电视剧",金装武术电影大全
 https://vip.ffzy-play7.com/20230512/24614_d66a3f5d/2000k/hls/mixed.m3u8
+#EXTINF:-1 tvg-name="峨眉电影" group-title="电影/电视剧",峨眉电影
+http://183.220.20.17:4321/udp/239.11.0.11:5140$四川移动
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="🇨🇳港台电影",岭南戏曲
+http://gs.jianghua.fun:7088/udp/239.77.0.122:5146
+#EXTINF:-1 tvg-name="广州综合" group-title="🇨🇳港台最新",广州综合
+http://rihou.cc:555/tv/[Cx]广州综合
+#EXTINF:-1 tvg-name="广州新闻" group-title="🇨🇳港台最新",广州新闻
+http://rihou.cc:555/tv/[Cx]广州新闻
+#EXTINF:-1 tvg-name="广州南国" group-title="🇨🇳港台最新",广州南国
+http://rihou.cc:555/tv/[Cx]广州南国
+#EXTINF:-1 tvg-name="广州综合" group-title="🚀国际频道(捐赠5元获取频道密码)",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9e5008d4b91944fa76a957a93ae54870&txTime=1903e5f1cfd
+#EXTINF:-1 tvg-name="广州新闻" group-title="🚀国际频道(捐赠5元获取频道密码)",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=4c09e8c2d093bcb692e036ae54ff87c7&txTime=1903e37cd8a
+#EXTINF:-1 tvg-name="广州南国都市" group-title="🚀国际频道(捐赠5元获取频道密码)",广州南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="威远综合频道[1920*1080]" group-title="地方台1000",威远综合频道[1920*1080]
+https://wy-live-pull.thecover.cn/rmtlive/fmzb1710746907096.m3u8
+#EXTINF:-1 tvg-name="广州综合频道[1280*720]" group-title="地方台1000",广州综合频道[1280*720]
+https://tencentplaygzrb01.gztv.com:443/live/zonghes.m3u8
+#EXTINF:-1 tvg-name="广州综合频道[1280*720]" group-title="地方台1000",广州综合频道[1280*720]
+http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
+#EXTINF:-1 tvg-name="广州新闻频道[1280*720]" group-title="地方台1000",广州新闻频道[1280*720]
+https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="广州新闻频道[1280*720]" group-title="地方台1000",广州新闻频道[1280*720]
+http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487
+#EXTINF:-1 tvg-name="广州南国都市频道[1920*1080]" group-title="地方台1000",广州南国都市频道[1920*1080]
+https://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 tvg-name="广州南国都市频道[1920*1080]" group-title="地方台1000",广州南国都市频道[1920*1080]
+http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
+#EXTINF:-1 tvg-name="东莞新闻综合[1280*720]" group-title="地方台1000",东莞新闻综合[1280*720]
+https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+#EXTINF:-1 tvg-name="东莞生活资讯[1280*720]" group-title="地方台1000",东莞生活资讯[1280*720]
+https://stream.sun0769.com/dgrtv1/mp4tv2_1500/index.m3u8
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="香港",岭南戏曲
+http://907698324.xyz:7088/udp/239.77.0.122:5146
+#EXTINF:-1 tvg-name="广州综合" group-title="香港",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701
+#EXTINF:-1 tvg-name="广州新闻" group-title="香港",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=48f6c06c32931ed1c2376b21ce91640c&txTime=18d1f31b604
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e4115b603801e53725e7debad2d4f5da&txTime=18dcb681fec
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=1b3fcaebe0459e7ca2876c2d5493cfac&txTime=18d047b699e
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=a484293b0e6036fb053179bdffaf7127&txTime=18e0d9e3c22
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&txSecret=7e4590b2320037d7ce49ce9eac2dd6c0
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=870cb528156f761b62bf8b8a7eec176a&txTime=18f4b58d76a
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=ae488fe9d79a8f3de023521ce7ce0766&txTime=18f2ea2cacf
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=8554699d06aed3f21425480824c75408&txTime=19095f3cb9c
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp;txSecret=7e4590b2320037d7ce49ce9eac2dd6c0
+#EXTINF:-1 tvg-name="广州综合" group-title="各地方台2",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=18398d13f0baf6bcc29c490266d38d0b&txTime=18dff22cf4d
