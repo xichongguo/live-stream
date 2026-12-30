@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="南充综合" group-title="本地节目",南充综合
-https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=e30b1f593e6ded1a594df86a689f72ca&wsTime=1798652174
+https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=21b46a8c1df7ce1e48b83c80d60b80a2&wsTime=1798683499
 #EXTINF:-1 tvg-name="西充综合" group-title="本地节目",西充综合
 https://bl.xichongtv.cn/xcrm206/ZHPD1126.m3u8?auth_key=1795685737-0-0-1f1dee54952b7e27ceba8f62619ee661
 #EXTINF:-1 tvg-name="川超" group-title="本地节目",川超
