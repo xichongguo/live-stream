@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="南充综合" group-title="本地节目",南充综合
-https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=206a435e2ef2f3559b97fdca2f62fbea&wsTime=1798868164
+https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8?wsSecret=db526f1c7687ab779e578f9ce917f045&wsTime=1798868331
 #EXTINF:-1 tvg-name="西充综合" group-title="本地节目",西充综合
 https://bl.xichongtv.cn/xcrm206/ZHPD1126.m3u8?auth_key=1795685737-0-0-1f1dee54952b7e27ceba8f62619ee661
 #EXTINF:-1 tvg-name="川超" group-title="本地节目",川超
-https://kscgc.scgchc.com/sctv/h5/v7/liveShare.html?id=2138491766076542977
+https://mmslivef.scgczm.com/chuanchao/20952.m3u8?auth_key=1798339174-0-0-676e50d5b0410a18cf58dda3197a6120
 #EXTINF:-1 tvg-name="充超" group-title="本地节目",充超
 https://yslive.ysxtv.cn/20261001/20261001.m3u8?auth_key=1790677924-0-0-b216ae49390c2f6bd4367c0fdadf36ad
 #EXTINF:-1 tvg-name="充超" group-title="本地节目",充超
@@ -27,6 +27,8 @@ https://zbs.cnncw.cn/live2/cjrysj20242.m3u8
 https://rmt.cnncw.cn/file/N1300/2026/03/02/7bcc4e6d-3f95-4a7b-8f1d-8f37c1b3f6f2.mp4
 #EXTINF:-1 tvg-name="走进四川西充" group-title="本地节目",走进四川西充
 https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/bf79b86799854dcf94733e9ce298aaf8/main.m3u8?spm=C53074552346.PV9rQgZS23fL.0.0&maxbr=2048
+#EXTINF:-1 tvg-name="川超" group-title="本地节目",川超
+https://kscgc.scgchc.com/sctv/h5/v7/liveShare.html?id=2138491766076542977
 #EXTINF:-1 tvg-name="CCTV-1" group-title="咪咕央视",CCTV-1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 #EXTINF:-1 tvg-name="CCTV-1" group-title="咪咕央视",CCTV-1
